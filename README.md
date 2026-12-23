@@ -1,93 +1,66 @@
-# Marcelo Arouca | QA Automation Engineer
+# 👨‍💻 Marcelo Arouca
 
-\<p align="center">   \<img src="assets/profile-banner.png" width="100%" alt="Marcelo Arouca - QA Automation Engineer"/> \</p>
+![QA Automation Engineer](https://img.shields.io/badge/QA_Automation_Engineer-0D1117?style=for-the-badge&logo=pytest&logoColor=2EA043)
 
-\<table> \<tr> \<td width="30%" valign="top">
+**10+ anos** garantindo a qualidade de software em sistemas críticos, integrações complexas e arquiteturas de automação. Foco em testes confiáveis, escaláveis e integrados ao CI/CD — unindo **Engenharia de Qualidade**, **API/Performance Testing** e **IA aplicada a QA**.
 
-### Marcelo Arouca
+*🇺🇸 Software Quality Assurance professional with 10+ years of experience in test automation, API & integration testing, performance engineering, and CI/CD quality gates.*
 
-**QA Automation Engineer**
-
-Software Quality
-Test Automation
-API Testing
-Performance Testing
-CI/CD
-
-🇧🇷 Brazil
-
-[LinkedIn](https://linkedin.com/in/marcelo-chain/)
-[GitHub](https://github.com/MarceloArouca)
+<p align="left">
+  <a href="https://linkedin.com/in/marcelo-chain/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/MarceloArouca">
+    <img src="https://img.shields.io/github/followers/MarceloArouca?label=Seguidores&style=for-the-badge&color=1f6feb&logo=github" alt="Seguidores" />
+  </a>
+  <img src="https://img.shields.io/github/stars/MarceloArouca?label=Estrelas&style=for-the-badge&color=238636&logo=github" alt="Estrelas" />
+  <img src="https://komarev.com/ghpvc/?username=MarceloArouca&label=Visualiza%C3%A7%C3%B5es&color=d97706&style=for-the-badge" alt="Visualizações" />
+</p>
 
 ---
 
-**Building Quality,**
-**Automating Confidence.**
+### 🛠️ Linguagens, Frameworks & Ferramentas
 
-\</td> \<td width="70%" valign="top">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,php,python,playwright,cypress,selenium,docker,git,githubactions,gitlab,mysql,linux&perline=7" alt="Tech Stack" />
+</p>
 
-## 👨‍💻 About Me | Sobre Mim
-
-🇧🇷 Profissional de Qualidade de Software com mais de 10 anos de experiência em testes, automação, análise técnica e melhoria contínua dos processos de qualidade.
-
-🇺🇸 Software Quality professional with over 10 years of experience in software testing, automation, technical analysis, and continuous improvement of quality processes.
-
-## 🛠️ Technologies | Tecnologias
-
-### Programming Languages
-
-\<p> \<img src="[https://skillicons.dev/icons?i=java,ts,js,python,php](https://skillicons.dev/icons?i=java,ts,js,python,php)" /> \</p>
-
-### Test Automation
-
-\<p> \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge\&logo=playwright\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge\&logo=cypress\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Appium-663399?style=for-the-badge&logo=appium&logoColor=white](https://img.shields.io/badge/Appium-663399?style=for-the-badge\&logo=appium\&logoColor=white)"/> \</p>
-
-### API, BDD & Testing
-
-\<p> \<img src="[https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge\&logo=junit5\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge\&logo=cucumber\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/RestAssured-3982CE?style=for-the-badge](https://img.shields.io/badge/RestAssured-3982CE?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)"/> \</p>
-
-### DevOps & Infrastructure
-
-\<p> \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,git,github,gitlab,mysql](https://skillicons.dev/icons?i=docker,kubernetes,git,github,gitlab,mysql)" /> \</p>
-
-### Performance & Reporting
-
-\<p> \<img src="[https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white](https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge\&logo=apachejmeter\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Grafana_k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white](https://img.shields.io/badge/Grafana_k6-7D64FF?style=for-the-badge\&logo=k6\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Allure_Report-FF6A00?style=for-the-badge](https://img.shields.io/badge/Allure_Report-FF6A00?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge\&logo=sonarqube\&logoColor=white)"/> \</p>
-
-\</td> \</tr> \</table>
+**Também no dia a dia:** `RestAssured` · `Cucumber / Gherkin` · `JUnit` · `Apache JMeter` · `Allure Report` · `JaCoCo` · `SonarQube` · `Maven` · `FHIR`
 
 ---
 
-## 📊 GitHub Statistics
+### 📊 Estatísticas
 
-\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=MarceloArouca&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=MarceloArouca\&show_icons=true\&theme=tokyonight\&hide_border=true)"/> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MarceloArouca&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MarceloArouca\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
-
----
-
-## 🚀 Featured Projects | Projetos em Destaque
-
-Projects demonstrating my experience in software quality, automation, API testing, and performance engineering.
-
-Projetos que demonstram minha experiência em qualidade de software, automação, testes de APIs e engenharia de performance.
-
-*Projects will be added as the portfolio evolves.*
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MarceloArouca&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&include_all_commits=true" alt="Estatísticas do GitHub de Marcelo Arouca" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarceloArouca&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&langs_count=8" alt="Linguagens mais usadas" />
+</p>
 
 ---
 
-## 🎯 Current Focus | Foco Atual
+<details>
+<summary><b>📄 Experiência, Áreas de Atuação & Aprendizado Contínuo (PT / EN)</b></summary>
+<br/>
 
-- Test Automation Architecture
-- API & Integration Testing
-- Mobile Automation
-- CI/CD and Quality Engineering
-- Performance Testing
-- Test Management & Traceability
-- AI applied to Software Testing
+#### 🇧🇷 Projetos & Atuação
+* **Setor Público & Saúde (Interoperabilidade):** Validação de integrações complexas de API, testes com padrão **FHIR**, validação automatizada de rotas e respostas.
+* **Sistemas Judiciais:** Automação web, migração de soluções legadas para **Playwright + TypeScript**, melhorias de arquitetura e componentes reutilizáveis.
+* **Qualidade & Engenharia:** Estratégia de testes, *Risk-Based Testing*, BDD, cobertura de código (JaCoCo), análise estática (SonarQube), performance (JMeter) e relatórios executivos (Allure).
+
+#### 🇺🇸 Experience Highlights
+* Development and maintenance of automated testing frameworks (Web, API & Integration).
+* Migration of legacy web automation suites to Playwright and TypeScript.
+* API validation using Java, RestAssured, and Cucumber (BDD).
+* Performance and load testing with Apache JMeter.
+* CI/CD integration, reporting, code coverage, and technical QA coordination.
+
+#### 🚀 Em evolução constante
+`Python / Pytest` · `Appium & Kotlin` · `Maestro` · `Grafana k6` · `Kubernetes` · `Jira & Xray` · `ReportPortal`
+
+</details>
 
 ---
 
-## 🤝 Let's Connect | Vamos Conectar
-
-\<p align="center"> \<a href="[https://linkedin.com/in/marcelo-chain/](https://linkedin.com/in/marcelo-chain/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/MarceloArouca](https://github.com/MarceloArouca)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \</p>
-
-\<p align="center"> \<i>Building Quality, Automating Confidence. 🚀\</i> \</p>
+<p align="center">
+  <b>QA Automation Engineer | Software Quality | Continuous Improvement</b>
+</p>
